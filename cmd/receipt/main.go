@@ -2,7 +2,8 @@ package main
 
 import (
 	"fmt"
-/)
+	"ls5/internal/commission"
+)
 
 func main() {
 	var sum int
@@ -19,7 +20,7 @@ func main() {
 		fmt.Println(" Неверная сумма! Минимум 500, максимум 15000000")
 	}
 
-	fmt.Print("Alif карта? (1-да/0-нет)")
+	fmt.Print("Alif карта? (1-да/0-нет):")
 	fmt.Scan(&cardType)
 	if cardType == 0 {
 		comm = commission.OtherCard(sum)
@@ -34,5 +35,5 @@ func main() {
 	fmt.Printf("Итого: %d сум\n", total)
 	fmt.Println("Статус: Исполнено")
 	fmt.Println("=====================")
-}
+
 }
